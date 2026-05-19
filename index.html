@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Sua Loja de Jogos</title>
+
+    <!-- Fontes modernas do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Link para o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- =============================================
+         HEADER - Topo com Logo, Busca e Carrinho
+         ============================================= -->
+    <header>
+        <div class="header-container">
+            <!-- Logo GameZone -->
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="6" width="20" height="12" rx="2"/>
+                    <path d="M6 12h4m-2-2v4"/>
+                    <path d="M15 13h.01M18 11h.01"/>
+                </svg>
+                Game<span>Zone</span>
+            </a>
+
+            <!-- Barra de Pesquisa -->
+            <div class="search-bar">
+                <input type="text" placeholder="Buscar jogos, gêneros, plataformas...">
+                <button type="button" aria-label="Buscar">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="m21 21-4.35-4.35"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Ícone do Carrinho -->
+            <div class="cart-icon" aria-label="Carrinho de compras">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"/>
+                    <circle cx="20" cy="21" r="1"/>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+                <span class="cart-badge">3</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- =============================================
+         NAVEGAÇÃO - Menu Principal
+         ============================================= -->
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Lançamentos</a></li>
+                <li><a href="#">Mais Vendidos</a></li>
+                <li><a href="#">Promoções</a></li>
+                <li><a href="#">Pré-Venda</a></li>
+                <li><a href="#">Consoles</a></li>
+                <li><a href="#">Acessórios</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =============================================
+         MAIN - Conteúdo Principal
+         ============================================= -->
+    <main>
+
+        <!-- =============================================
+             SEÇÃO 1: BANNER DE DESTAQUE (Hero)
+             ============================================= -->
+        <section class="hero-banner">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>
+                        <span class="highlight-purple">CYBER</span><span class="highlight-green">ODYSSEY</span>
+                    </h2>
+                    <p>Explore um mundo cyberpunk imersivo com gráficos de última geração, jogabilidade revolucionária e uma história que vai te prender do início ao fim. O lançamento mais aguardado do ano chegou!</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                            Comprar Agora
+                        </button>
+                        <button class="btn btn-secondary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="5 3 19 12 5 21 5 3"/>
+                            </svg>
+                            Ver Trailer
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&h=400&fit=crop" alt="Cyber Odyssey - Jogo em Destaque">
+                    <span class="hero-badge">Novo!</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================
+             SEÇÃO 2: GRID DE JOGOS EM DESTAQUE
+             ============================================= -->
+        <section class="games-section">
+            <div class="section-header">
+                <h2>Jogos em <span>Destaque</span></h2>
+                <div class="section-line"></div>
+                <p>Os títulos mais populares da semana com os melhores preços</p>
+            </div>
+
+            <div class="games-grid">
+                <!-- Jogo 1 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b2b0a?w=400&h=300&fit=crop" alt="Shadow Legends">
+                        <div class="game-card-overlay">
+                            <span class="game-card-badge">-30% OFF</span>
+                        </div>
+                    </div>
+                    <div class="game-card-info">
+                        <h3 class="game-card-title">Shadow Legends</h3>
+                        <div class="game-card-platforms">
+                            <span class="platform-tag">PC</span>
+                            <span class="platform-tag">PS5</span>
+                            <span class="platform-tag">Xbox</span>
+                        </div>
+                        <div class="game-card-footer">
+                            <div class="game-price">
+                                <span class="old-price">R$ 249,90</span>
+                                R$ 174,90
+                            </div>
+                            <button class="btn-add-cart">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Jogo 2 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=400&h=300&fit=crop" alt="Neon Racer X">
+                        <div class="game-card-overlay">
+                            <span class="game-card-badge">Novo</span>
+                        </div>
+                    </div>
+                    <div class="game-card-info">
+                        <h3 class="game-card-title">Neon Racer X</h3>
+                        <div class="game-card-platforms">
+                            <span class="platform-tag">PC</span>
+                            <span class="platform-tag">PS5</span>
+                        </div>
+                        <div class="game-card-footer">
+                            <div class="game-price">
+                                R$ 199,90
+                            </div>
+                            <button class="btn-add-cart">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Jogo 3 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=400&h=300&fit=crop" alt="Space Frontier">
+                        <div class="game-card-overlay">
+                            <span class="game-card-badge">-50% OFF</span>
+                        </div>
+                    </div>
+                    <div class="game-card-info">
+                        <h3 class="game-card-title">Space Frontier</h3>
+                        <div class="game-card-platforms">
+                            <span class="platform-tag">PC</span>
+                            <span class="platform-tag">Switch</span>
+                        </div>
+                        <div class="game-card-footer">
+                            <div class="game-price">
+                                <span class="old-price">R$ 179,90</span>
+                                R$ 89,90
+                            </div>
+                            <button class="btn-add-cart">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Jogo 4 -->
+                <article class="game-card">
+                    <div class="game-card-image">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=400&h=300&fit=crop" alt="Pixel Warriors">
+                        <div class="game-card-overlay">
+                            <span class="game-card-badge">Mais Vendido</span>
+                        </div>
+                    </div>
+                    <div class="game-card-info">
+                        <h3 class="game-card-title">Pixel Warriors</h3>
+                        <div class="game-card-platforms">
+                            <span class="platform-tag">PC</span>
+                            <span class="platform-tag">PS5</span>
+                            <span class="platform-tag">Xbox</span>
+                            <span class="platform-tag">Switch</span>
+                        </div>
+                        <div class="game-card-footer">
+                            <div class="game-price">
+                                R$ 129,90
+                            </div>
+                            <button class="btn-add-cart">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 5v14M5 12h14"/>
+                                </svg>
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- =============================================
+             SEÇÃO 3: CATEGORIAS DE JOGOS
+             ============================================= -->
+        <section class="categories-section">
+            <div class="categories-container">
+                <div class="section-header">
+                    <h2>Explore por <span>Categoria</span></h2>
+                    <div class="section-line"></div>
+                    <p>Encontre o jogo perfeito para o seu estilo</p>
+                </div>
+
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">⚔️</div>
+                        <h3>Ação</h3>
+                        <p>128 jogos</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏎️</div>
+                        <h3>Corrida</h3>
+                        <p>64 jogos</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🧙</div>
+                        <h3>RPG</h3>
+                        <p>95 jogos</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🎯</div>
+                        <h3>Tiro</h3>
+                        <p>82 jogos</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏟️</div>
+                        <h3>Esportes</h3>
+                        <p>45 jogos</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🧩</div>
+                        <h3>Estratégia</h3>
+                        <p>56 jogos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =============================================
+             SEÇÃO 4: NEWSLETTER
+             ============================================= -->
+        <section class="newsletter-section">
+            <div class="newsletter-box">
+                <div class="newsletter-content">
+                    <h2>Fique por Dentro das <span style="color: var(--neon-green); text-shadow: 0 0 20px var(--neon-green-glow);">Novidades</span></h2>
+                    <p>Receba em primeira mão os lançamentos, promoções exclusivas e cupons de desconto diretamente no seu e-mail.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Inscrição realizada com sucesso!');">
+                        <input type="email" placeholder="Digite seu melhor e-mail" required>
+                        <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =============================================
+         FOOTER - Rodapé Personalizado
+         ============================================= -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Coluna 1: Marca -->
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="6" width="20" height="12" rx="2"/>
+                            <path d="M6 12h4m-2-2v4"/>
+                            <path d="M15 13h.01M18 11h.01"/>
+                        </svg>
+                        Game<span>Zone</span>
+                    </div>
+                    <p>A melhor loja de jogos digitais do Brasil. Oferecemos os títulos mais recentes com preços competitivos e entrega instantânea. Jogue mais, pague menos!</p>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Como Comprar</a></li>
+                        <li><a href="#">Política de Reembolso</a></li>
+                        <li><a href="#">Suporte ao Cliente</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Categorias -->
+                <div class="footer-links">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#">Jogos de Ação</a></li>
+                        <li><a href="#">Jogos de RPG</a></li>
+                        <li><a href="#">Jogos de Corrida</a></li>
+                        <li><a href="#">Jogos Indie</a></li>
+                        <li><a href="#">Consoles</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 4: Contato -->
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><a href="#">contato@gamezone.com.br</a></li>
+                        <li><a href="#">(11) 4002-8922</a></li>
+                        <li><a href="#">São Paulo, SP - Brasil</a></li>
+                        <li><a href="#">FAQ / Dúvidas</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 GameZone. Todos os direitos reservados. Desenvolvido com 💜 e 💚.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter/X">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Discord">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 9a5 5 0 0 0-5-5H5a5 5 0 0 0-5 5v6a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5V9z"/>
+                            <path d="M8 12h.01M12 12h.01M16 12h.01"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
